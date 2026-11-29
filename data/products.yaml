@@ -844,7 +844,7 @@ products:
   B0GJTXVN9Z: {name: 'Apple AirTag (2nd Generation), 4 Pack', rating: '4.6', count: '12,614', checked: '2026-11-03'}
   B073NYB7R2: {name: 'SURE LOCK TSA Approved Cable Luggage Locks', rating: '4.7', count: '16,692', checked: '2026-11-03'}
   B01CNGXR6C: {name: 'travel inspira Digital Luggage Scale, 110 lb', rating: '4.7', count: '14,565', checked: '2026-11-03'}
-  B00186URTY: {name: 'Addalock The Original Portable Door Lock', rating: '4.4', count: '16,795', checked: '2026-11-03'}
+  B00186URTY: {name: 'Addalock The Original Portable Door Lock', rating: '4.4', count: '16,793', checked: '2026-11-30'}
   B00TTD9BRC: {name: 'CeraVe Moisturizing Cream, 19 oz', rating: '4.7', count: '144,524', checked: '2026-11-03'}
   B0DSQ3MHLN: {name: 'La Roche-Posay Cicaplast Balm B5', rating: '4.7', count: '23,600', checked: '2026-11-03'}
   B006IB5T4W: {name: 'Aquaphor Healing Ointment, 14 oz', rating: '4.8', count: '88,573', checked: '2026-11-03'}
@@ -7285,3 +7285,298 @@ products:
     rating: '4.4'
     count: 21,422
     checked: '2026-11-28'
+  B0BNH6Q3XV:
+    name: 'YASONIC Never Rust Aluminum Hanging Shower Caddy, 3-Tier with Hooks'
+    rating: '4.6'
+    count: 8,530
+    checked: '2026-11-30'
+  B0BLSCY6PR:
+    name: 'EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Stainless Steel'
+    rating: '4.4'
+    count: 50,262
+    checked: '2026-11-30'
+  B07KWXWKJX:
+    name: 'SMARTAKE 2-Pack Corner Shower Caddy, SUS304 Stainless Steel'
+    rating: '4.6'
+    count: 14,997
+    checked: '2026-11-30'
+  B08346G71S:
+    name: 'SEIRIONE Rustproof Corner Shower Caddy Tension Pole, 4 Baskets'
+    rating: '4.5'
+    count: 8,557
+    checked: '2026-11-30'
+  B0B1LDT2HX:
+    name: 'TreeLen Rustproof Hanging Shower Caddy, 2 Shelves, 4 Hooks'
+    rating: '4.4'
+    count: 1,219
+    checked: '2026-11-30'
+  B00MW8NBW2:
+    name: 'Greener Chef Extra Large Bamboo Cutting Board with Juice Groove, 18 in'
+    rating: '4.7'
+    count: 18,068
+    checked: '2026-11-30'
+  B07XG1WPTL:
+    name: 'Sonder Los Angeles Laurel Teak Edge Grain Cutting Board with Juice Groove'
+    rating: '4.7'
+    count: 1,700
+    checked: '2026-11-30'
+  B0B14XKSL1:
+    name: 'Empune 30 x 20 in Bamboo Turkey Carving Board with Juice Groove'
+    rating: '4.6'
+    count: 7,750
+    checked: '2026-11-30'
+  B0835WTPX4:
+    name: 'OXO Good Grips Plastic Carving & Cutting Board'
+    rating: '4.6'
+    count: 3,203
+    checked: '2026-11-30'
+  B091118V8T:
+    name: 'KitchenAid Classic Cutting Board with Perimeter Trench, 11 x 14 in'
+    rating: '4.4'
+    count: 4,510
+    checked: '2026-11-30'
+  B09VBTKKV4:
+    name: 'LC-dolida Bluetooth Sleep Headphones Headband'
+    rating: '4.4'
+    count: 6,801
+    checked: '2026-11-30'
+  B07DG279MB:
+    name: 'TOPOINT Bluetooth Sleep Mask with Headphones'
+    rating: '4.3'
+    count: 13,060
+    checked: '2026-11-30'
+  B0FLK7TKL8:
+    name: 'MUSICOZY 3D Silk Bluetooth Sleep Mask Headphones'
+    rating: '4.3'
+    count: 2,754
+    checked: '2026-11-30'
+  B0HP9L4J2Q:
+    name: 'Mudtun Ultra-Thin Sleep Earbuds for Side Sleepers'
+    rating: '4.6'
+    count: 1,825
+    checked: '2026-11-30'
+  B0HP1NRFSV:
+    name: 'Piegricdiat Invisible Sleep Earbuds for Side Sleepers'
+    rating: '4.3'
+    count: 2,757
+    checked: '2026-11-30'
+  B07D2XMDJB:
+    name: 'ihuan Ventilated Weight Lifting Gloves with Wrist Wrap Support'
+    rating: '4.5'
+    count: 35,262
+    checked: '2026-11-30'
+  B01I956VZU:
+    name: 'Trideer Weight Lifting Gloves with Wrist Support'
+    rating: '4.6'
+    count: 8,426
+    checked: '2026-11-30'
+  B07KQP1X5T:
+    name: 'ATERCEL Workout Gloves for Men and Women'
+    rating: '4.5'
+    count: 48,436
+    checked: '2026-11-30'
+  B07F8LTPGC:
+    name: 'SIMARI Padded Weight Lifting Gloves with Wrist Wraps'
+    rating: '4.5'
+    count: 15,484
+    checked: '2026-11-30'
+  B07SH1P6Y1:
+    name: 'Skott Evo 2 Weightlifting Gloves with Integrated Wrist Wraps'
+    rating: '4.5'
+    count: 6,263
+    checked: '2026-11-30'
+  B0CBTXSBFW:
+    name: 'Zakkart Cat Perch for Windowsill with Bolsters, Large'
+    rating: '4.7'
+    count: 6,198
+    checked: '2026-11-30'
+  B09WCY6Q9N:
+    name: 'AMOSIJOY Foldable Cat Window Perch with Metal Frame'
+    rating: '4.5'
+    count: 13,610
+    checked: '2026-11-30'
+  B0CX4YWZVH:
+    name: 'AMOSIJOY Wooden Cat Windowsill Perch with Cushion Bed'
+    rating: '4.7'
+    count: 4,889
+    checked: '2026-11-30'
+  B0F9FB86V8:
+    name: 'Zakkart SnugCloud Foldable Cat Window Perch, Large'
+    rating: '4.7'
+    count: 1,873
+    checked: '2026-11-30'
+  B086PJLB7M:
+    name: 'ZALALOVA Cat Window Perch Hammock with Fleece Blanket'
+    rating: '4.3'
+    count: 6,273
+    checked: '2026-11-30'
+  B07Q1GHB5X:
+    name: 'Hontry 10x25 Compact Binoculars'
+    rating: '4.5'
+    count: 24,661
+    checked: '2026-11-30'
+  B07VLXKZ33:
+    name: 'Adasion 12x42 Binoculars with Phone Adapter and Tripod'
+    rating: '4.6'
+    count: 18,171
+    checked: '2026-11-30'
+  B0B56BFH7P:
+    name: 'NETVUE by Birdfy Smart Bird Feeder with 2K Camera'
+    rating: '4.4'
+    count: 1,572
+    checked: '2026-11-30'
+  B00YSU3WG2:
+    name: 'Nature''s Hangout Window Bird Feeder with Suction Cups'
+    rating: '4.5'
+    count: 22,331
+    checked: '2026-11-30'
+  B008RFSU66:
+    name: 'More Birds Vintage Glass Hummingbird Feeder, 20 oz'
+    rating: '4.6'
+    count: 6,608
+    checked: '2026-11-30'
+  B007FJ0FJU:
+    name: 'Kaytee Hummingbird ElectroNectar, Ready to Use, 64 oz'
+    rating: '4.6'
+    count: 30,041
+    checked: '2026-11-30'
+  B07QR384N7:
+    name: 'HIPHOP PANDA Ultra Soft Hooded Baby Towel'
+    rating: '4.8'
+    count: 14,897
+    checked: '2026-11-30'
+  B081SFS6SW:
+    name: 'Burt''s Bees Baby Organic Cotton Hooded Towels, 2-Pack'
+    rating: '4.8'
+    count: 12,074
+    checked: '2026-11-30'
+  B00X22L0AC:
+    name: 'Hudson Baby Cotton Animal Face Hooded Towel'
+    rating: '4.8'
+    count: 29,241
+    checked: '2026-11-30'
+  B0CV7V5KK7:
+    name: 'KeaBabies Hooded Baby Towel'
+    rating: '4.8'
+    count: 3,672
+    checked: '2026-11-30'
+  B0D7QC1R35:
+    name: 'SWEET DOLPHIN Muslin Hooded Baby Bath Towels, 2-Pack'
+    rating: '4.8'
+    count: 4,527
+    checked: '2026-11-30'
+  B0CW1RWKLL:
+    name: 'Giraffe Tools Lightweight Hybrid Garden Hose, 5/8 in x 50 ft'
+    rating: '4.4'
+    count: 1,811
+    checked: '2026-11-30'
+  B08D3RSM3Y:
+    name: 'YAMATIC Flexible Garden Hose, 5/8 in x 50 ft'
+    rating: '4.3'
+    count: 6,556
+    checked: '2026-11-30'
+  B082PPQB65:
+    name: 'Rosy Earth 304 Stainless Steel Metal Garden Hose, 100 ft'
+    rating: '4.4'
+    count: 9,448
+    checked: '2026-11-30'
+  B0GWFN7Y8T:
+    name: 'Pocket Hose Ballistic 50 ft Expandable Garden Hose'
+    rating: '4.3'
+    count: 5,396
+    checked: '2026-11-30'
+  B0GDQ15K67:
+    name: 'KETTOYA Non-Expanding Garden Hose, 100 ft'
+    rating: '4.3'
+    count: 4,836
+    checked: '2026-11-30'
+  B00U398RDU:
+    name: 'VIZ-PRO Magnetic Dry Erase Board, 36 x 24 in'
+    rating: '4.6'
+    count: 38,602
+    checked: '2026-11-30'
+  B07K6CGJ94:
+    name: 'Amazon Basics Magnetic Dry Erase Whiteboard, Black Wood Frame'
+    rating: '4.6'
+    count: 28,753
+    checked: '2026-11-30'
+  B01M14RQVX:
+    name: 'XBoard Double-Sided Magnetic Whiteboard, 36 x 24 in'
+    rating: '4.6'
+    count: 7,211
+    checked: '2026-11-30'
+  B07S454R96:
+    name: 'Quartet Glass Dry Erase Desktop Computer Pad, 18 x 6 in'
+    rating: '4.8'
+    count: 9,946
+    checked: '2026-11-30'
+  B0BRZZ26FS:
+    name: 'Cazeyoo Magnetic Desktop Whiteboard with Stand, 16 x 12 in'
+    rating: '4.7'
+    count: 1,164
+    checked: '2026-11-30'
+  B0BXMNC25J:
+    name: 'Febreze Car Air Freshener Vent Clips, 4 Count'
+    rating: '4.4'
+    count: 30,913
+    checked: '2026-11-30'
+  B00LM54ZD0:
+    name: 'LITTLE TREES Hanging Car Air Freshener, Black Ice, 24 Count'
+    rating: '4.6'
+    count: 26,874
+    checked: '2026-11-30'
+  B01H7D7BKY:
+    name: 'LITTLE TREES Vent Wrap Car Air Freshener, New Car Scent, 16 Count'
+    rating: '4.5'
+    count: 4,047
+    checked: '2026-11-30'
+  B07KQXLVKZ:
+    name: 'Meguiar''s Whole Car Air Re-Fresher Odor Eliminating Mist'
+    rating: '4.5'
+    count: 4,578
+    checked: '2026-11-30'
+  B08D353QVL:
+    name: 'CLEVAST Bamboo Charcoal Air Purifying Bags, 4 x 200g'
+    rating: '4.3'
+    count: 5,161
+    checked: '2026-11-30'
+  B08CKXH579:
+    name: 'VIRIDI Portable Hotel Door Lock'
+    rating: '4.4'
+    count: 1,883
+    checked: '2026-11-30'
+  B0DDYKFTLH:
+    name: 'Guard Dog Security Blocklock Portable Door Lock'
+    rating: '4.3'
+    count: 1,147
+    checked: '2026-11-30'
+  B00M30SQGA:
+    name: 'SABRE 120 dB Wedge Door Stop Security Alarm'
+    rating: '4.4'
+    count: 7,027
+    checked: '2026-11-30'
+  B01M0X4QM4:
+    name: 'EMDMAK Door Stop Alarm, 120 dB, Pack of 2'
+    rating: '4.4'
+    count: 9,428
+    checked: '2026-11-30'
+  B0CSG1Q6HP:
+    name: 'Gwabee Velvet Heatless Curls Headband Set with Satin Bonnet'
+    rating: '4.4'
+    count: 3,567
+    checked: '2026-11-30'
+  B0C2C69RTK:
+    name: 'ZILAMPU Heatless Curls 70 in Curling Headband'
+    rating: '4.3'
+    count: 1,715
+    checked: '2026-11-30'
+  B07BXZHYGK:
+    name: 'xnicx 47-Piece Heatless Flexi Rods Set'
+    rating: '4.4'
+    count: 19,260
+    checked: '2026-11-30'
+  B0182XCOGE:
+    name: 'Tifara Beauty Heatless Flexible Foam Hair Rollers, 42-Pack'
+    rating: '4.3'
+    count: 46,017
+    checked: '2026-11-30'
