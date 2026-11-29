@@ -6,7 +6,7 @@ category: beauty
 description: >-
   Turn an ordinary evening into a spa night: a step-by-step ritual with a cleansing balm, an LED face mask, a rich night cream, a lip mask and a silk pillowcase.
 date: '2026-10-29'
-updated: '2026-10-29'
+updated: '2026-11-29'
 author: Digital Profit Review Editors
 hero:
   image: assets/beauty/hero-spa
@@ -16,7 +16,7 @@ products:
 - B08MJZYW8P
 - B0DSGJCS47
 - B00175YVOS
-- B07XXPHQZK
+- B072BHZ41J
 - B0FJYZH32G
 comparison:
 - asin: B08MJZYW8P
@@ -25,7 +25,7 @@ comparison:
   best_for: Beauty-tech lovers
 - asin: B00175YVOS
   best_for: Comfort for dry skin
-- asin: B07XXPHQZK
+- asin: B072BHZ41J
   best_for: The finishing touch
 - asin: B0FJYZH32G
   best_for: Protecting your hair and night creams
@@ -136,9 +136,9 @@ Anyone with dry lips.
 
 ### Cons
 
-- Berry scent
+- Vanilla scent
 
-{{ product B07XXPHQZK }}
+{{ product B072BHZ41J }}
 
 ## Step 5: Sleep on Slip Pure Silk
 

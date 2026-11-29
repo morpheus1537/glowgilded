@@ -5,7 +5,7 @@ slug: beauty-discovery-gifts-exploring-new-routine
 category: beauty
 description: Compare practical picks for a beauty enthusiast exploring textures, scents and a new lip color, with verified Amazon ratings, honest trade-offs and buying guida
 date: '2026-11-08'
-updated: '2026-11-08'
+updated: '2026-11-29'
 author: Digital Profit Review Editors
 hero:
   image: assets/beauty/beauty-discovery-gifts-exploring-new-routine
@@ -14,7 +14,7 @@ products:
 - B0FY85BTGY
 - B0130MFX74
 - B0848Y5D4B
-- B07XXPHQZK
+- B072BHZ41J
 comparison:
 - asin: B0FY85BTGY
   best_for: Body cream discovery
@@ -22,7 +22,7 @@ comparison:
   best_for: Personal fragrance choice
 - asin: B0848Y5D4B
   best_for: Deliberate lip color
-- asin: B07XXPHQZK
+- asin: B072BHZ41J
   best_for: Overnight lip care
 faq:
 - question: Is a popular fragrance a safe blind gift for everyone?
@@ -111,7 +111,7 @@ This is worth considering for someone who wants this specific lipstick shade.
 {{ product B0848Y5D4B }}
 
 
-## Overnight lip care: LANEIGE Lip Sleeping Mask (Berry)
+## Overnight lip care: LANEIGE Lip Sleeping Mask (Vanilla)
 
 ### Why we like it
 
@@ -132,7 +132,7 @@ This is worth considering for someone who likes a separate nighttime lip-care st
 
 - Ingredients or scent may not suit sensitive lips.
 
-{{ product B07XXPHQZK }}
+{{ product B072BHZ41J }}
 
 
 ## Buying tips

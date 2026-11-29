@@ -6,7 +6,7 @@ category: beauty
 description: >-
   A simple, luxurious morning and evening skincare routine built on five well-reviewed products, with the right order, how often to use each, and honest pros and cons.
 date: '2026-10-29'
-updated: '2026-10-29'
+updated: '2026-11-29'
 author: Digital Profit Review Editors
 hero:
   image: assets/beauty/hero-routine
@@ -16,7 +16,7 @@ products:
 - B08MJZYW8P
 - B00949CTQQ
 - B00175YVOS
-- B07XXPHQZK
+- B072BHZ41J
 - B00BEEK5II
 comparison:
 - asin: B08MJZYW8P
@@ -25,7 +25,7 @@ comparison:
   best_for: Visible pores and rough texture
 - asin: B00175YVOS
   best_for: Sealing everything in overnight
-- asin: B07XXPHQZK
+- asin: B072BHZ41J
   best_for: Soft lips by morning
 - asin: B00BEEK5II
   best_for: A light layer under sunscreen and makeup
@@ -141,10 +141,10 @@ Anyone with dry or chapped lips.
 
 ### Cons
 
-- Berry scent
+- Vanilla scent
 - Spatula application
 
-{{ product B07XXPHQZK }}
+{{ product B072BHZ41J }}
 
 ## Morning moisturizer: ELEMIS Pro-Collagen Marine Cream
 

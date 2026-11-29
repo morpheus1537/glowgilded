@@ -146,7 +146,7 @@ Anyone who makes or wants to make long pasta like spaghetti, fettuccine, tagliat
 
 ## More gift ideas for cooks
 
-For more ideas for the person who cooks for everyone, see our [best kitchen gadget gifts for home cooks](/kitchen/best-kitchen-gadget-gifts-for-home-cooks/) and our [Christmas baking gifts for bakers](/kitchen/christmas-baking-gifts-for-bakers/). Cooks who like big batches of sauce or soup may also love our [winter soup making essentials](/kitchen/winter-soup-making-essentials/), and if the pasta lover is also hosting the holiday dinner, our [Christmas hostess gifts](/home/christmas-hostess-gifts/) have more ideas. For small add-ons, try our [stocking stuffers under $20](/gifts/stocking-stuffers-under-20/), or browse by person and budget with our [gift finder](/gift-finder/).
+For more ideas for the person who cooks for everyone, see our [best kitchen gadget gifts for home cooks](/kitchen/best-kitchen-gadget-gifts-for-home-cooks/) and our [Christmas baking gifts for bakers](/kitchen/christmas-baking-gifts-for-bakers/). Cooks who like big batches of sauce or soup may also love our [winter soup making essentials](/kitchen/winter-soup-making-essentials/), and if the pasta lover is also hosting the holiday dinner, our [Christmas hostess gifts](/home/christmas-hostess-gifts/) have more ideas. For small add-ons, try our [stocking stuffers under $20](/home/stocking-stuffers-under-20/), or browse by person and budget with our [gift finder](/gift-finder/).
 
 ## The bottom line
 

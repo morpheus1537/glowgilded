@@ -6,7 +6,7 @@ category: beauty
 description: >-
   Five highly rated luxury skincare gifts, from a cult cleansing balm to a pure silk pillowcase, with who each suits, honest pros and cons, and gifting tips.
 date: '2026-10-29'
-updated: '2026-10-29'
+updated: '2026-11-29'
 author: Digital Profit Review Editors
 hero:
   image: assets/beauty/hero-gift-guide
@@ -16,7 +16,7 @@ products:
 - B08MJZYW8P
 - B00BEEK5II
 - B0FJYZH32G
-- B07XXPHQZK
+- B072BHZ41J
 - B00175YVOS
 comparison:
 - asin: B08MJZYW8P
@@ -25,7 +25,7 @@ comparison:
   best_for: Normal to combination skin, under makeup
 - asin: B0FJYZH32G
   best_for: Hair and skin care lovers alike
-- asin: B07XXPHQZK
+- asin: B072BHZ41J
   best_for: Dry lips and add-on gifts
 - asin: B00175YVOS
   best_for: Dry or mature skin, colder months
@@ -145,10 +145,10 @@ Literally everyone with lips, especially in cold, dry weather.
 
 ### Cons
 
-- Berry scent and flavor is not for everyone
+- Vanilla scent and flavor is not for everyone
 - Applied with a small spatula, which some find fussy
 
-{{ product B07XXPHQZK }}
+{{ product B072BHZ41J }}
 
 ## Best for dry skin: ELEMIS Pro-Collagen Night Cream
 
