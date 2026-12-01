@@ -1,5 +1,20 @@
 # Amazon products used in articles. Re-verify rating/count on Amazon and update `checked` (YYYY-MM-DD) when you add or recheck one.
 products:
+  B0CLQQC52B:
+    name: Best Choice Products 18" Ceramic Christmas Tree, Green w/ Multicolored Lights
+    rating: '4.8'
+    count: 1,770
+    checked: '2026-12-01'
+  B08CXW8SVN:
+    name: Touchat Sherpa Red and Black Buffalo Plaid Christmas Throw Blanket (60" x 70")
+    rating: '4.8'
+    count: 6,522
+    checked: '2026-12-01'
+  B00EXYG7FG:
+    name: Melissa & Doug Countdown to Christmas Wooden Advent Calendar
+    rating: '4.8'
+    count: 7,070
+    checked: '2026-12-01'
   B0158EQJSY:
     name: Bedsure GentleSoft Sherpa Fleece Throw
     rating: '4.7'
