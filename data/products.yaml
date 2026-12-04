@@ -854,7 +854,7 @@ products:
   B071XB18BF: {name: 'CAR GUYS Super Cleaner Interior Car Cleaner', rating: '4.5', count: '24,963', checked: '2026-11-03'}
   B08LN6CZKD: {name: 'HMPLL 10-Piece Car Detailing Brush Set', rating: '4.5', count: '10,003', checked: '2026-11-03'}
   B0BKNQ7YQW: {name: 'Chemical Guys Professional Microfiber Towels, 12 Pack', rating: '4.7', count: '26,185', checked: '2026-11-03'}
-  B006LXOJC0: {name: 'BLACK+DECKER dustbuster AdvancedClean Cordless Handheld Vacuum', rating: '4.4', count: '112,284', checked: '2026-11-22'}
+  B006LXOJC0: {name: 'BLACK+DECKER dustbuster AdvancedClean Cordless Handheld Vacuum', rating: '4.4', count: '112,415', checked: '2026-12-04'}
   B07RPQGJQB: {name: 'HERO RFID Blocking Neck Wallet Passport Holder', rating: '4.7', count: '12,499', checked: '2026-11-03'}
   B0GJTXVN9Z: {name: 'Apple AirTag (2nd Generation), 4 Pack', rating: '4.6', count: '12,614', checked: '2026-11-03'}
   B073NYB7R2: {name: 'SURE LOCK TSA Approved Cable Luggage Locks', rating: '4.7', count: '16,692', checked: '2026-11-03'}
@@ -8809,4 +8809,14 @@ products:
     name: 'Marc Anthony Grow Long Anti-Breakage Hair Mask'
     rating: '4.4'
     count: 20,046
+    checked: '2026-12-04'
+  B001GXPZEQ:
+    name: 'Apollo Tools 39-Piece General Household Tool Set, Pink'
+    rating: '4.7'
+    count: 21,304
+    checked: '2026-12-04'
+  B0D9B96TBX:
+    name: 'Astercook 13-Piece Kitchen Knife Set with Blade Guards, Cream'
+    rating: '4.8'
+    count: 7,101
     checked: '2026-12-04'
