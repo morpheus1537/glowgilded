@@ -81,3 +81,10 @@ Add one entry to `data/categories.yaml` and create `content/<key>/`.
 - **Sticky "Check price on Amazon" bar** for the first pick.
 - **Author schema**: Organization by default; add `author_person:` (name, bio, url) to use a Person.
 - **/llms.txt** (AI answer engines), **robots.txt** (explicitly allows GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended, Bingbot, Applebot), **/gift-finder/products.json**, **/search/index.json**, homepage "Most popular picks" (by Amazon rating count).
+
+
+## Deployment
+- Production host: Cloudflare Pages project `digitalprofitreview` (<https://digitalprofitreview.pages.dev>). Pushes to `main` auto-deploy.
+- Cloudflare Pages does not run `build.py`; run it locally and commit the output as before.
+- `_headers` sets asset cache lifetimes; `_redirects` keeps legacy `.html` URLs working.
+- Vercel remains connected to the same repo as a fallback until the nameservers for `digitalprofitreview.com` are switched to Cloudflare.
