@@ -1,6 +1,6 @@
 # Digital Profit Review (digitalprofitreview.com)
 
-This is a static site. `build.py` turns Markdown articles into HTML, and the generated HTML is committed to the repo. Vercel serves it and auto-deploys every push to `main`. Vercel does not run the build, so **you must run `python3 build.py` and commit its output.**
+This is a static site. `build.py` turns Markdown articles into HTML, and the generated HTML is committed to the repo. Cloudflare Pages serves it (project `digitalprofitreview`, <https://digitalprofitreview.pages.dev>) and auto-deploys every push to `main`; Vercel remains connected for now. Neither platform runs the build, so **you must run `python3 build.py` and commit its output.**
 
 ## Folder structure
 ```
